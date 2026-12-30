@@ -1,6 +1,6 @@
 # Мои рейсы
 
-Расписание пилота, изменения рабочего плана и лётная книжка Wader на Android. После загрузки расписание доступно без интернета.
+Расписание пилота, изменения рабочего плана и экспорт рейсов в logbook Wader на Android. После загрузки расписание доступно без интернета.
 
 **[Скачать последнюю версию (APK)](https://github.com/veksteel/flight-app-releases/releases/latest/download/flight-app.apk)** · [Что нового](https://github.com/veksteel/flight-app-releases/releases/latest) · [Все версии](https://github.com/veksteel/flight-app-releases/releases)
 
