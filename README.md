@@ -2,7 +2,7 @@
 
 Расписание пилота, изменения рабочего плана и лётная книжка Wader на Android. После загрузки расписание доступно без интернета.
 
-**[Скачать последнюю версию (APK)](https://github.com/veksteel/flight-app-releases/releases/download/v0.4.12/flight-app-0.4.12.apk)** · [Что нового](https://github.com/veksteel/flight-app-releases/releases/latest) · [Все версии](https://github.com/veksteel/flight-app-releases/releases)
+**[Скачать последнюю версию (APK)](https://github.com/veksteel/flight-app-releases/releases/latest/download/flight-app.apk)** · [Что нового](https://github.com/veksteel/flight-app-releases/releases/latest) · [Все версии](https://github.com/veksteel/flight-app-releases/releases)
 
 Для телефонов с Android 8.0 и новее.
 
